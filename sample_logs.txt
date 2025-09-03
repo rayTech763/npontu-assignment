@@ -1,0 +1,9 @@
+INFO: User Sarah clicked on the 'Pepperoni Pizza' page.
+INFO: The system started loading the price for Pepperoni Pizza. [time_taken=100ms]
+INFO: User John clicked on the 'Checkout' button.
+INFO: The system tried to confirm John's order with the database.
+WARNING: The database is getting full. 19 of 20 spaces are used.
+ERROR: The system could not confirm John's order. Request timed out after 5000ms.
+INFO: User John's page is still loading... [time_taken=5100ms]
+ERROR: The system could not load the price for Sarah's pizza. Request timed out.
+INFO: User Sarah's page is still loading... [time_taken=5500ms]

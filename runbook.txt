@@ -1,0 +1,21 @@
+RUNBOOK: HOW TO FIX A SLOW WEBSITE WITH TIMEOUT ERRORS
+
+What this fixes: This fixes the error "Request timed out" when the database is full.
+
+Step 1: Check if the database is full.
+-   Go to the website's monitoring dashboard.
+-   Look for a graph called "Database Connections" or "Connection Pool."
+-   If the graph shows the number is at or near the maximum (e.g., 20/20), this is the problem.
+
+Step 2: Fix the problem immediately.
+-   Simple Fix: Restart the website software. This will empty all the connections and give everyone a fresh start. (Note: This will cause the website to be down for about 1 minute).
+
+-   Better Fix: Increase the number of connections the database can handle.
+    -   Find the website's configuration file.
+    -   Look for a setting called max_connections or connection_pool_size.
+    -   Change the number from 20 to a higher number, like 30.
+    -   Save the file and restart the website.
+
+Step 3: Make sure it doesn't happen again.
+-   Tell the developers about the problem. They need to check the code to make sure it's not hogging all the connections.
+-   Ask them to set up an alarm to send an email if the database connections ever get above 80% full again.
